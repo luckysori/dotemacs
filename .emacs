@@ -741,7 +741,7 @@
          (executable-find "emacs-lsp-booster"))
         (progn
           (message "Using emacs-lsp-booster for %s!" orig-result)
-          (cons "emacs-lsp-booster" orig-result))
+          (append '("emacs-lsp-booster" "--") orig-result))
       orig-result)))
 (advice-add
  'lsp-resolve-final-command
