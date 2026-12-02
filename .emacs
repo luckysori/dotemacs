@@ -1405,6 +1405,17 @@
  :straight (prolog :type built-in)
  :config (add-to-list 'auto-mode-alist '("\\.pl$" . prolog-mode)))
 
+(use-package
+ sweeprolog
+ :straight
+ (sweeprolog
+  :type git
+  :host github
+  :repo "SWI-Prolog/packages-sweep"
+  :files
+  ("sweeprolog.el" "sweeprolog-pce-theme.el" "sweep.pl"))
+ :commands (sweeprolog-describe-predicate sweeprolog-describe-module))
+
 (use-package just-mode)
 
 (use-package justl)

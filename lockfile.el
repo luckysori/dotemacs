@@ -123,6 +123,7 @@
  ("org-download" . "c8be2611786d1d8d666b7b4f73582de1093f25ac")
  ("org-pomodoro" . "3f5bcfb80d61556d35fc29e5ddb09750df962cc6")
  ("org-tree-slide" . "e2599a106a26ce5511095e23df4ea04be6687a8a")
+ ("packages-sweep" . "f6df971ed6513c091a62eca045ebe981d46fa169")
  ("parseclj" . "6af22372e0fe14df882dd300b22b12ba2d7e00b0")
  ("parseedn" . "3407e4530a367b6c2b857dae261cdbb67a440aaa")
  ("pdf-tools" . "365f88238f46f9b1425685562105881800f10386")
