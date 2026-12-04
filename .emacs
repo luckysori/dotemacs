@@ -1403,6 +1403,7 @@
 (use-package
  prolog
  :straight (prolog :type built-in)
+ :custom (prolog-program-name "swipl")
  :config (add-to-list 'auto-mode-alist '("\\.pl$" . prolog-mode)))
 
 (use-package
