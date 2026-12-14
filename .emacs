@@ -1938,7 +1938,12 @@ and displays the selected session's chat + input buffer pair."
 
 ;;; Agent Shell (for Anthropic/Claude):
 
-(use-package agent-shell)
+(use-package
+ agent-shell
+ :bind ("C-c t" . agent-shell-anthropic-start-claude-code)
+ :custom
+ ;; Default `minimal' resumes via `session/resume', which shows no history.
+ (agent-shell-session-restore-verbosity 'full))
 
 ;;; jujutsu:
 
